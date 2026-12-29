@@ -1,0 +1,88 @@
+//Get Author By ID {3}
+
+//Create Author
+{
+  "a_name": "George Eliot"
+}
+
+//Update Author {10}
+{
+  "a_name": "Emily Brontë"
+}
+
+//Delete Author {11}
+
+//Get Book By ID {8}
+
+//Create Book
+{
+  "title": "Wuthering Heights",
+  "a_id": 10,
+  "published_date": "1847-12-01",
+  "price": 449.00
+}
+
+//Update Book {28}
+{
+  "title": "Jane Eyre",
+  "a_id": 11,
+  "published_date": "1847-10-16",
+  "price": 399.00
+}
+
+//Delete Book {29}
+
+//Create Employee
+{
+  "e_name": "Jiya Shah",
+  "e_status": "active"
+}
+
+//Update Employee {1}
+{
+  "e_name": "Rohit Sharma",
+  "e_status": "disabled"
+}
+
+//Create Customer
+{
+  "c_name": "Bhavya Bhatt",
+  "email": "bhavya@gmail.com",
+  "phone": "8219119315",
+  "c_status": "active"
+}
+
+//Update Customer {1}
+{
+  "c_name": "Varima Bhatt",
+  "email": "varima@gmail.com",
+  "phone": "9414737390",
+  "c_status": "disabled"
+}
+
+//Create Order using OrderItems
+{
+  "c_id": 2,
+  "e_id": 2,
+  "address": "Indraninagar, Bangalore",
+  "o_status": "Order Confirmed",
+  "items": [
+    {
+      "b_id": 25,
+      "quantity": 2
+    },
+    {
+      "b_id": 19,
+      "quantity": 1
+    },
+    {
+      "b_id": 5,
+      "quantity": 3
+    }
+  ]
+}
+
+//Update Order Status {1}
+{
+  "o_status": "Shipped"
+}
